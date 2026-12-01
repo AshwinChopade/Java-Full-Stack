@@ -1,4 +1,4 @@
-package com.ep5Inheritance;
+package com.ep6Inheritance;
 
 public class Vehicle {
     private String engine;

@@ -1,4 +1,4 @@
-package com.ep5Inheritance.inheritance2;
+package com.ep6Inheritance.inheritance2;
 
 public class Bike extends Vehicle{
     // Default constructor for Bike to initialize values
