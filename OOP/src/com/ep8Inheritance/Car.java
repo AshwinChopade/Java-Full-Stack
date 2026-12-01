@@ -1,4 +1,4 @@
-package com.ep6Inheritance;
+package com.ep8Inheritance;
 
 public class Car extends Vehicle{
     private String steering;

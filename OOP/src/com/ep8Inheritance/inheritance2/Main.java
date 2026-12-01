@@ -1,4 +1,4 @@
-package com.ep6Inheritance.inheritance2;
+package com.ep8Inheritance.inheritance2;
 
 public class Main {
     public static void main(String[] args) {
